@@ -49,8 +49,11 @@
 .pwa-tx{flex:1 1 auto;min-width:0;line-height:1.4}
 .pwa-tx b{display:block;font-size:13px;color:#fff;letter-spacing:-.02em}
 .pwa-tx span{display:block;font-size:11.4px;color:#AEBBCE;margin-top:2px}
-.pwa-go{flex:0 0 auto;border:0;border-radius:10px;padding:10px 13px;font-size:12.8px;font-weight:800;letter-spacing:-.02em;
+.pwa-go{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;gap:6px;border:0;border-radius:10px;
+  padding:10px 13px;font-size:12.8px;font-weight:800;letter-spacing:-.02em;
   color:#2A1F06;background:linear-gradient(180deg,#E7C079,#C49233);cursor:pointer;white-space:nowrap}
+.pwa-foot{display:inline-flex;align-items:center;gap:7px;margin-top:12px;border:1px solid #DCE3EF;background:#fff;
+  color:#2F4E77;border-radius:10px;padding:9px 13px;font-size:12.4px;font-weight:800;letter-spacing:-.02em;cursor:pointer}
 .pwa-go[hidden]{display:none}
 .pwa-x{flex:0 0 auto;width:26px;height:26px;border:0;background:transparent;color:#8FA0B8;font-size:19px;line-height:1;cursor:pointer}
 body.pwa-on{padding-bottom:76px}
@@ -82,7 +85,7 @@ body.pwa-on .pwa-foot{margin-bottom:6px}
       <div class="go">열기 →</div>
     </a>
   </div>
-  <footer>모바일 화면에 맞춰 제작된 시안이며, 실제 서비스 오픈 전 미리보기입니다.<br>문의는 기존에 안내드린 채널로 부탁드립니다.<br><button class="pwa-foot" id="pwaHead" type="button">📱 앱으로 설치하기</button></footer>
+  <footer>모바일 화면에 맞춰 제작된 시안이며, 실제 서비스 오픈 전 미리보기입니다.<br>문의는 기존에 안내드린 채널로 부탁드립니다.<br><button class="pwa-foot" id="pwaHead" type="button"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="6.5" y="2.5" width="11" height="19" rx="2.6" stroke="currentColor" stroke-width="1.8"/><path d="M10.6 18.4h2.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg> 앱으로 설치하기</button></footer>
 </div>
 
 <!-- ======================================================== 앱 설치 (PWA) -->
@@ -90,7 +93,7 @@ body.pwa-on .pwa-foot{margin-bottom:6px}
   <div class="pwa-in">
     <span class="pwa-ic" aria-hidden="true"><img src="icon-96.png" alt=""></span>
     <p class="pwa-tx"><b id="pwaTitle">앱으로 설치</b><span id="pwaMsg">홈 화면에 추가하면 아이콘으로 바로 열립니다.</span></p>
-    <button class="pwa-go" id="pwaGo" type="button">📱 앱으로 설치하기</button>
+    <button class="pwa-go" id="pwaGo" type="button"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="6.5" y="2.5" width="11" height="19" rx="2.6" stroke="currentColor" stroke-width="1.8"/><path d="M10.6 18.4h2.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg> 앱으로 설치하기</button>
     <button class="pwa-x" id="pwaX" type="button" aria-label="설치 안내 닫기">×</button>
   </div>
 </div>
