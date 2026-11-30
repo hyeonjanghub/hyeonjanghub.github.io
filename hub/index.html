@@ -475,8 +475,11 @@ button.fchip:hover{border-color:#CFD9E8}
 .pwa-tx{flex:1 1 auto;min-width:0;line-height:1.4}
 .pwa-tx b{display:block;font-size:13px;color:#fff;letter-spacing:-.02em}
 .pwa-tx span{display:block;font-size:11.4px;color:#AEBBCE;margin-top:2px}
-.pwa-go{flex:0 0 auto;border:0;border-radius:10px;padding:10px 13px;font-size:12.8px;font-weight:800;letter-spacing:-.02em;
+.pwa-go{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;gap:6px;border:0;border-radius:10px;
+  padding:10px 13px;font-size:12.8px;font-weight:800;letter-spacing:-.02em;
   color:#2A1F06;background:linear-gradient(180deg,#E7C079,#C49233);cursor:pointer;white-space:nowrap}
+.pwa-foot{display:inline-flex;align-items:center;gap:7px;margin-top:12px;border:1px solid #DCE3EF;background:#fff;
+  color:#2F4E77;border-radius:10px;padding:9px 13px;font-size:12.4px;font-weight:800;letter-spacing:-.02em;cursor:pointer}
 .pwa-go[hidden]{display:none}
 .pwa-x{flex:0 0 auto;width:26px;height:26px;border:0;background:transparent;color:#8FA0B8;font-size:19px;line-height:1;cursor:pointer}
 body.pwa-on{padding-bottom:76px}
@@ -513,7 +516,7 @@ body.pwa-on .pwa-foot{margin-bottom:6px}
     </nav>
     <div class="head-act">
       <span class="chip">접수 운영 중</span>
-      <button class="btn btn-line btn-sm" id="pwaHead" type="button">📱 앱으로 설치</button>
+      <button class="btn btn-line btn-sm" id="pwaHead" type="button"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="6.5" y="2.5" width="11" height="19" rx="2.6" stroke="currentColor" stroke-width="1.8"/><path d="M10.6 18.4h2.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg> 앱으로 설치</button>
       <a class="btn btn-line btn-sm" href="#team-form">시공팀 등록</a>
       <a class="btn btn-primary btn-sm" href="#job-form">일감 올리기</a>
       <button class="hamb" id="hamb" aria-label="메뉴 열기" aria-expanded="false"><i></i></button>
@@ -815,7 +818,7 @@ body.pwa-on .pwa-foot{margin-bottom:6px}
 
     <div class="entry-note">
       <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M12 3l2.4 5.1 5.6.7-4.1 3.9 1 5.6L12 15.6 7.1 18.3l1-5.6L4 8.8l5.6-.7L12 3z" stroke="#A97A24" stroke-width="1.8" stroke-linejoin="round"/></svg>
-      <span><b>입점 안내(시안)</b> — 초기 오픈 기간에는 시공팀 등록이 무료입니다. 일감과 팀이 충분히 모인 뒤
+      <span><b>입점 안내</b> — 초기 오픈 기간에는 시공팀 등록이 무료입니다. 일감과 팀이 충분히 모인 뒤
         시공팀 대상 <b>월 정액 입점비</b>와 <b>상단 노출·배너</b> 상품을 안내할 예정이며, 일감 등록은 계속 무료로 둡니다.</span>
     </div>
 
@@ -1716,7 +1719,7 @@ Object.keys(FORMS).forEach(function(kind){
   <div class="pwa-in">
     <span class="pwa-ic" aria-hidden="true"><img src="icon-96.png" alt=""></span>
     <p class="pwa-tx"><b id="pwaTitle">앱으로 설치</b><span id="pwaMsg">홈 화면에 추가하면 아이콘으로 바로 열립니다.</span></p>
-    <button class="pwa-go" id="pwaGo" type="button">📱 앱으로 설치하기</button>
+    <button class="pwa-go" id="pwaGo" type="button"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="6.5" y="2.5" width="11" height="19" rx="2.6" stroke="currentColor" stroke-width="1.8"/><path d="M10.6 18.4h2.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg> 앱으로 설치하기</button>
     <button class="pwa-x" id="pwaX" type="button" aria-label="설치 안내 닫기">×</button>
   </div>
 </div>
